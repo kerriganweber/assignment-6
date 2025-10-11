@@ -90,3 +90,20 @@ def company_directory():
 
 # Run the CLI program
 company_directory()
+
+
+# Working with recursive insertion in the TeamTree class gave me a much clearer understanding of how recursion can be used to traverse and manipulate hierarchical data structures like trees.
+#  Initially, it felt abstract, but breaking it down step by step helped me with seeing the logic more clearly.
+#  The recursive strategies I used are very powerful. Rather than using loops or managing a stack manually, the function relies on Python’s call stack to explore the tree.
+#  Each recursive call handles a smaller part of the overall structure, and once the right place is found and the new node is added, the rest of the calls naturally finish and return.
+#  When working with a recursive insertion you should start with a base case. Check if the node is None, or if the manager has been found. It is also important to break the problem down, keep calling the function on smaller parts of the tree.
+#  Also let the system handle the stack, I didn’t need to manage state across function calls. Python did it for me, understanding this recursive pattern gave me more confidence in working with trees and showed me how recursion can make complex tasks feel clean and elegant when used properly. 
+
+# One of the first problems I encountered was locating the correct insertion point when the specified manager didn’t actually exist in the tree. 
+# The recursive search would methodically check every branch left and right, only to return empty-handed if the manager was never found. I realized how easy it is to lose track of the outcome without a clear return value or flag to signal success. This made me appreciate the importance of using side effects, like printing an error message.
+#  I learned how crucial it is to verify that left or right is actually unoccupied before inserting. Another lesson came from handling user input. I hadn’t initially considered how simple input inconsistencies, like extra spaces or incorrect capitalization could prevent valid insertions.
+#  It became clear that normalizing input and validating expected values like "left" or "right" were critical steps for making the program more reliable and user-friendly. 
+
+# Trees might become preferable when data naturally forms hierarchies, nested relationships, or when you need efficient ordered access that respects a parent–child structure.
+#  Trees let you represent containment, precedence, branching decisions, and ordered indexing in ways that arrays, lists, or hash tables cannot match without additional bookkeeping.
+#  Some examples are, org charts, file systems, decision trees, etc. 
